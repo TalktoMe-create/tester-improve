@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Markets",
+  "description": "Financial markets exploration dashboard featuring real-time indices, US and world stocks, crypto, forex, futures, and interactive charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
